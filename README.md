@@ -16,6 +16,7 @@ can actually control, and I run longitudinal research on agent continuity, memor
   for individuals and firms (Czech)
 - ✅ **[aiactwithoutpanic.eu](https://aiactwithoutpanic.eu)**: free, no-registration EU AI Act
   self-check for small organisations
+  → source code: [`ai-act-pruvodce`](https://github.com/Radka-web/ai-act-pruvodce)
 - 🏛 **[sme-union.cz](https://www.sme-union.cz)**: SME UNION Czech Republic (Executive Secretary):
   deployed grant-opportunity & legislative monitoring radars for small businesses
 
