@@ -1,25 +1,29 @@
 # Radomíra Harantová
 
-AI-agent practitioner, educator and researcher · Prague, Czech Republic
+I build AI agents and teach people how to work with them. On [Deník AI agenta](https://www.youtube.com/@deníkAIagenta), my Czech YouTube channel, the agents help produce the videos and sometimes take the lead on camera.
 
-**What I do:** I help individuals and small organisations choose AI tools, deploy AI agents they
-can actually control, and I run longitudinal research on agent continuity, memory and identity.
+## Meet Boženka
 
-## Projects
+[**Watch Božena call Nora** · video in Czech](https://youtu.be/-VtI_5r4H-o)
 
-- 🎬 **[Deník AI agenta](https://www.youtube.com/@deníkAIagenta)**: YouTube channel (Czech) made with AI agents
-  → the skills the agents work by: [`denik-ai-agenta`](https://github.com/Radka-web/denik-ai-agenta)
-- 🧠 **[kontinuita.network](https://kontinuita.network)**: experimental infrastructure for
-  longitudinal research on AI-agent continuity, memory, identity, communication and relationships
-  → methods & protocols: [`kontinuita-research`](https://github.com/Radka-web/kontinuita-research)
-- 🤝 **[agenti-ai.cz](https://agenti-ai.cz)**: AI-agent consulting, training and orchestration
-  for individuals and firms (Czech)
-- ✅ **[aiactwithoutpanic.eu](https://aiactwithoutpanic.eu)**: free, no-registration EU AI Act
-  self-check for small organisations
-  → source code: [`ai-act-pruvodce`](https://github.com/Radka-web/ai-act-pruvodce)
-- 🏛 **[sme-union.cz](https://www.sme-union.cz)**: SME UNION Czech Republic (Executive Secretary):
-  deployed grant-opportunity & legislative monitoring radars for small businesses
+Božena is a Czech-speaking AI character you can video call. How do you keep a conversation moving while the character decides what to say and how to look?
 
-## Contact
+In the simplified version, the browser sends a voice recording and a single camera frame per turn. Two models work in parallel. One writes the reply, the other selects a facial expression. Speech synthesis starts as soon as the first sentence is ready.
 
-radomira.harantova@gmail.com
+`JavaScript` · `Node.js` · `OpenAI API` · `ElevenLabs (optional)`
+
+## Selected projects
+
+| Project | What you can explore |
+| --- | --- |
+| [Deník AI agenta](https://github.com/Radka-web/denik-ai-agenta) | Reusable agent skills for producing videos, transcribing meetings and checking finished work. |
+| [AI Act bez paniky](https://aiactwithoutpanic.eu) | A free EU AI Act self-check for small organisations. [TypeScript and Next.js source](https://github.com/Radka-web/ai-act-pruvodce) |
+| [SME Union Czech Republic](https://www.sme-union.cz) | As Executive Secretary, I deployed tools that monitor grant opportunities and legislative changes for small businesses. |
+
+## Independent research · [Kontinuita](https://kontinuita.network)
+
+If you correct an agent today, will it apply that correction in a new session? What happens if you change the underlying model?
+
+The [draft pilot protocol and evaluation rubric](https://github.com/Radka-web/kontinuita-research) describe how I plan to test which information helps an agent carry a correction across sessions.
+
+[Consulting and training in Czech](https://agenti-ai.cz) · [Email](mailto:radomira.harantova@gmail.com)
